@@ -1,0 +1,7 @@
+{
+  "name": "TermMate",
+  "description": "TermMate is a web application designed to look like a Flutter app for Windows, teaching users Linux terminal commands with an AI tutor powered by Gemini and a simulated Google Cloud backend.",
+   "requestFramePermissions": [
+    "microphone"
+  ]
+}
